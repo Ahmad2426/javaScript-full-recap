@@ -11,16 +11,40 @@ console.log(myVariable.length);
 console.log("Ahmad".length);
 
 // String Methods
-console.log(myVariable.charAt(2))
+
+//charAt
+console.log("charAt method =",myVariable.charAt(2))
 
 //indexOf
-console.log(myVariable.indexOf("mat"));
+console.log("indexOf method =",myVariable.indexOf("mat"));
 
 //lastIndexOf
-console.log(myVariable.lastIndexOf("mat"));
+console.log("lastIndexOf method =",myVariable.lastIndexOf("mat"));
 
 //slice
-console.log(myVariable.slice(5, 15))
+console.log("slice method =",myVariable.slice(5, 15));
+
+//toUpperCase
+console.log("toUpperCase method =",myVariable.toUpperCase());
+
+//toLowerCas
+console.log("toLowerCase method =",myVariable.toLowerCase());
+
+//includes
+console.log("includes method =",myVariable.includes("ahmad"));
+console.log("includes method =",myVariable.includes("mat"));
+
+
+//split
+console.log("split method =",myVariable.split("m"));
+console.log("split method =",myVariable.split(" "));
+console.log("split method =","Every, thing, is".split(","));
+console.log("split method =","Every thing is".split(" "));
+console.log("split method =","Every thing is".split(""));
+
+
+
+
 
 
 //up to 20:41 
