@@ -1,0 +1,29 @@
+/* - content-box: عرض محتوا را مشخص می‌کند و Padding و Border به آن اضافه می‌شوند.
+- border-box: عرض کل جعبه را مشخص می‌کند و Padding و Border داخل همان عرض قرار می‌گیرند. */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    width: 100%;
+    font-size: 16px;
+    background-color: #000;
+    color: #fff;
+}
+
+main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 250%;
+    
+}
