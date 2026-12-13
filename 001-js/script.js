@@ -1,3 +1,5 @@
+// Lesson 1
+
 console.log("Bismillah");
 console.log(typeof "Ahmad");
 console.log(typeof 22);

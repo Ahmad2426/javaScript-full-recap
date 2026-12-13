@@ -1,3 +1,6 @@
+
+// Lesson 2
+
 //Numbers Methode 
 
 // An integer is a whole number.
